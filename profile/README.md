@@ -14,8 +14,6 @@
 
 - [Web Client](https://web.osmium.fufu.skin) - [OsmiumWeb Repository](https://github.com/OsmiumRemote/OsmiumWeb)
 
-- [简体中文](./README-CN.md)
-
 ---
 
 ### Before opening an issue, please verify that you are on the latest version and attach the appropriate labels.
@@ -50,7 +48,6 @@
 - Windows 10 2004+ or Windows 11 x64 is required; a GPU with hardware encode/decode is recommended for 4K and high frame rates
 - Installing optional virtual peripheral drivers or configuring unattended system-service auto-start requires **administrator privileges**
 - **Privacy Screen**, **Quick Launch**, and **Remote Power / Wake-on-LAN** require host-side permissions enabled in Settings; Wake-on-LAN also requires BIOS and NIC support
-- **Do not report security vulnerabilities through public issues** — see [SECURITY.md](./SECURITY.md); for general help, see [SUPPORT.md](./SUPPORT.md)
 
 ## Supported Languages
 
